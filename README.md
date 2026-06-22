@@ -1,4 +1,4 @@
-# f-r-PhD-station-risk-map
+# the-station-risk-map
 
 Station-specific gastric lymph-node risk-map **scaffold** for Maximilian Herbert Dressler's PhD application portfolio and future research work.
 
@@ -107,4 +107,8 @@ The test asserts that:
 
 The HTML portfolio should treat this repo as the provenance/source repository for the risk-map concept, not as a validated model. Portfolio wording should remain conservative:
 
-> Interactive station-risk scaffold; canonical data and provenance maintained in `f-r-PhD-station-risk-map`; clinical calibration pending KLASS/SNUH data.
+> Interactive station-risk scaffold; canonical data and provenance maintained in `the-station-risk-map`; clinical calibration pending KLASS/SNUH data.
+
+## Tooling Disclosure
+
+AI-assisted tooling was used to support code review, test maintenance, documentation editing, and repository preparation. The research question, interpretation of results, and final project decisions remain the author's responsibility.
