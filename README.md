@@ -20,9 +20,9 @@ It contains:
 
 This is **not** the same as:
 
-- [`f-r-PhD-calculator`](https://github.com/Herbert-Research/f-r-PhD-calculator) — patient-level recurrence/survival calculator using TNM/nodal-count/survival-style models
-- [`f-r-PhD-validation-`](https://github.com/Herbert-Research/f-r-PhD-validation-) — validation/calibration workflows and synthetic station-level experiments
-- [`f-r-PhD-visualisation`](https://github.com/Herbert-Research/f-r-PhD-visualisation) — TCGA/staging/survival visualisation package
+- [`the-gastric-cancer-risk-calculator`](https://github.com/Herbert-Research/the-gastric-cancer-risk-calculator) — patient-level recurrence/survival calculator using TNM/nodal-count/survival-style models
+- [`the-medical-ai-validation`](https://github.com/Herbert-Research/the-medical-ai-validation) — validation/calibration workflows and synthetic station-level experiments
+- [`the-gastric-cancer-staging-visualization`](https://github.com/Herbert-Research/the-gastric-cancer-staging-visualization) — TCGA/staging/survival visualisation package
 
 The current map was originally a local frontend scaffold in `projects/phd-snuh/application-portfolio`, then imported into the PhD HTML portfolio. This repo exists because that provenance should be explicit and auditable.
 
