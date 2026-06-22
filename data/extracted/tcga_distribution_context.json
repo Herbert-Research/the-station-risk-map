@@ -1,0 +1,223 @@
+{
+  "provenance": {
+    "generatedAtUtc": "2026-06-22T11:19:10.288Z",
+    "generator": "src/build-tcga-context.cjs",
+    "sourceFile": "data/source/tcga_2018_clinical_data.tsv",
+    "sourceDataset": "cBioPortal stad_tcga_pan_can_atlas_2018 (Stomach Adenocarcinoma, TCGA PanCancer Atlas)",
+    "sourceSha256": "06126b0af8d74d26d7c3602cbc75f59b0cad28e1f6b5738045262476d9f2c0f3",
+    "sourceRecords": 440,
+    "sourceRegistryId": "DC-TCGA-001",
+    "disclaimer": "External real-world cohort context only. TCGA has no per-station lymph-node labels and is not a station-risk calibration source. Not for clinical use."
+  },
+  "layer": "external_realworld_context",
+  "cohort": "TCGA stomach adenocarcinoma (PanCancer Atlas 2018)",
+  "nRecords": 440,
+  "nWithTandNStage": 417,
+  "caveat": "Descriptive cohort context only. TCGA has overall AJCC N stage but NO per-station lymph-node labels, so it cannot calibrate station-level risk. Do not blend into the station model.",
+  "distributions": {
+    "tStage": [
+      {
+        "value": "T3",
+        "n": 198,
+        "percent": 46
+      },
+      {
+        "value": "T4",
+        "n": 117,
+        "percent": 27.2
+      },
+      {
+        "value": "T2",
+        "n": 92,
+        "percent": 21.4
+      },
+      {
+        "value": "T1",
+        "n": 23,
+        "percent": 5.3
+      }
+    ],
+    "tStageRaw": [
+      {
+        "value": "T3",
+        "n": 198,
+        "percent": 45
+      },
+      {
+        "value": "T2",
+        "n": 69,
+        "percent": 15.7
+      },
+      {
+        "value": "T4A",
+        "n": 59,
+        "percent": 13.4
+      },
+      {
+        "value": "T4",
+        "n": 31,
+        "percent": 7
+      },
+      {
+        "value": "T4B",
+        "n": 27,
+        "percent": 6.1
+      },
+      {
+        "value": "T1B",
+        "n": 15,
+        "percent": 3.4
+      },
+      {
+        "value": "T2B",
+        "n": 14,
+        "percent": 3.2
+      },
+      {
+        "value": "TX",
+        "n": 10,
+        "percent": 2.3
+      },
+      {
+        "value": "T2A",
+        "n": 9,
+        "percent": 2
+      },
+      {
+        "value": "T1",
+        "n": 6,
+        "percent": 1.4
+      },
+      {
+        "value": "T1A",
+        "n": 2,
+        "percent": 0.5
+      }
+    ],
+    "nStage": [
+      {
+        "value": "N0",
+        "n": 131,
+        "percent": 31
+      },
+      {
+        "value": "N1",
+        "n": 118,
+        "percent": 28
+      },
+      {
+        "value": "N3",
+        "n": 88,
+        "percent": 20.9
+      },
+      {
+        "value": "N2",
+        "n": 85,
+        "percent": 20.1
+      }
+    ],
+    "tumorLocationIcd10": [
+      {
+        "value": "Pyloric antrum",
+        "n": 156,
+        "percent": 35.5
+      },
+      {
+        "value": "Cardia",
+        "n": 110,
+        "percent": 25
+      },
+      {
+        "value": "Body / corpus",
+        "n": 101,
+        "percent": 23
+      },
+      {
+        "value": "Fundus",
+        "n": 53,
+        "percent": 12
+      },
+      {
+        "value": "Stomach, unspecified",
+        "n": 19,
+        "percent": 4.3
+      },
+      {
+        "value": "Lesser curvature",
+        "n": 1,
+        "percent": 0.2
+      }
+    ],
+    "histologyDetailed": [
+      {
+        "value": "Stomach Adenocarcinoma",
+        "n": 165,
+        "percent": 37.5
+      },
+      {
+        "value": "Intestinal Type Stomach Adenocarcinoma",
+        "n": 81,
+        "percent": 18.4
+      },
+      {
+        "value": "Tubular Stomach Adenocarcinoma",
+        "n": 79,
+        "percent": 18
+      },
+      {
+        "value": "Diffuse Type Stomach Adenocarcinoma",
+        "n": 72,
+        "percent": 16.4
+      },
+      {
+        "value": "Mucinous Stomach Adenocarcinoma",
+        "n": 22,
+        "percent": 5
+      },
+      {
+        "value": "Signet Ring Cell Carcinoma of the Stomach",
+        "n": 13,
+        "percent": 3
+      },
+      {
+        "value": "Papillary Stomach Adenocarcinoma",
+        "n": 8,
+        "percent": 1.8
+      }
+    ],
+    "grade": [
+      {
+        "value": "G3",
+        "n": 263,
+        "percent": 59.8
+      },
+      {
+        "value": "G2",
+        "n": 156,
+        "percent": 35.5
+      },
+      {
+        "value": "G1",
+        "n": 12,
+        "percent": 2.7
+      },
+      {
+        "value": "GX",
+        "n": 9,
+        "percent": 2
+      }
+    ],
+    "sex": [
+      {
+        "value": "Male",
+        "n": 284,
+        "percent": 64.5
+      },
+      {
+        "value": "Female",
+        "n": 156,
+        "percent": 35.5
+      }
+    ]
+  }
+}

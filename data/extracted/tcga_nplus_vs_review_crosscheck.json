@@ -1,0 +1,166 @@
+{
+  "provenance": {
+    "generatedAtUtc": "2026-06-22T11:19:10.288Z",
+    "generator": "src/build-tcga-context.cjs",
+    "sourceFile": "data/source/tcga_2018_clinical_data.tsv",
+    "sourceDataset": "cBioPortal stad_tcga_pan_can_atlas_2018 (Stomach Adenocarcinoma, TCGA PanCancer Atlas)",
+    "sourceSha256": "06126b0af8d74d26d7c3602cbc75f59b0cad28e1f6b5738045262476d9f2c0f3",
+    "sourceRecords": 440,
+    "sourceRegistryId": "DC-TCGA-001",
+    "disclaimer": "External real-world cohort context only. TCGA has no per-station lymph-node labels and is not a station-risk calibration source. Not for clinical use."
+  },
+  "layer": "plausibility_crosscheck",
+  "method": "TCGA pN+ proportion per T stage vs heuristic band [max single station, union-sum upper bound] from systematic-review per-station rates (portfolio stations).",
+  "caveat": "Plausibility check only. pN+ (count-based AJCC staging) and per-station prevalence (pooled per-station denominators across cohorts) are not the same quantity; the band is heuristic. Out-of-band results are reported, not corrected.",
+  "portfolioStations": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8a",
+    "9",
+    "11p",
+    "12a"
+  ],
+  "perTStage": [
+    {
+      "tStage": "T1",
+      "tcga": {
+        "nodePositive": 6,
+        "nWithKnownN": 22,
+        "nodePositivePercent": 27.3,
+        "ci95": {
+          "lower": 13.2,
+          "upper": 48.2
+        }
+      },
+      "literatureReference": {
+        "stationsUsed": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8a",
+          "9",
+          "11p",
+          "12a"
+        ],
+        "usesProxyStations": true,
+        "maxSingleStationPercent": 5.5,
+        "maxSingleStation": "3",
+        "unionUpperBoundPercent": 16.7,
+        "independenceModelPercent": 15.6
+      },
+      "verdict": "above_literature_band",
+      "withinBand": false
+    },
+    {
+      "tStage": "T2",
+      "tcga": {
+        "nodePositive": 49,
+        "nWithKnownN": 88,
+        "nodePositivePercent": 55.7,
+        "ci95": {
+          "lower": 45.3,
+          "upper": 65.6
+        }
+      },
+      "literatureReference": {
+        "stationsUsed": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8a",
+          "9",
+          "11p",
+          "12a"
+        ],
+        "usesProxyStations": true,
+        "maxSingleStationPercent": 21.9,
+        "maxSingleStation": "3",
+        "unionUpperBoundPercent": 94.8,
+        "independenceModelPercent": 63.9
+      },
+      "verdict": "within_literature_band",
+      "withinBand": true
+    },
+    {
+      "tStage": "T3",
+      "tcga": {
+        "nodePositive": 141,
+        "nWithKnownN": 195,
+        "nodePositivePercent": 72.3,
+        "ci95": {
+          "lower": 65.6,
+          "upper": 78.1
+        }
+      },
+      "literatureReference": {
+        "stationsUsed": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8a",
+          "9",
+          "11p",
+          "12a"
+        ],
+        "usesProxyStations": true,
+        "maxSingleStationPercent": 41.9,
+        "maxSingleStation": "3",
+        "unionUpperBoundPercent": 100,
+        "independenceModelPercent": 89.9
+      },
+      "verdict": "within_literature_band",
+      "withinBand": true
+    },
+    {
+      "tStage": "T4",
+      "tcga": {
+        "nodePositive": 90,
+        "nWithKnownN": 112,
+        "nodePositivePercent": 80.4,
+        "ci95": {
+          "lower": 72,
+          "upper": 86.7
+        }
+      },
+      "literatureReference": {
+        "stationsUsed": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8a",
+          "9",
+          "11p",
+          "12a"
+        ],
+        "usesProxyStations": true,
+        "maxSingleStationPercent": 71,
+        "maxSingleStation": "3",
+        "unionUpperBoundPercent": 100,
+        "independenceModelPercent": 98.2
+      },
+      "verdict": "within_literature_band",
+      "withinBand": true
+    }
+  ]
+}

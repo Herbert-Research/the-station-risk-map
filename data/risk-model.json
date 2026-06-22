@@ -1,0 +1,307 @@
+{
+  "stations": [
+    {
+      "id": 1,
+      "name": "Right paracardial",
+      "label": "1",
+      "x": 50,
+      "y": 8,
+      "baseRisk": 8,
+      "note": "Routinely dissected in total gastrectomy. Risk increases sharply with upper-third tumors.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Anatomical station defined by JGCA/Japanese nodal-station classification; CT mapping places high-risk region near the cardia and ascending branch of the left gastric artery. Directional location modifier is literature-informed, not a calibrated probability.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Left paracardial",
+      "label": "2",
+      "x": 30,
+      "y": 12,
+      "baseRisk": 8,
+      "note": "Routinely dissected in total gastrectomy. Highest risk for upper-third and cardia tumors.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Anatomical station defined by JGCA/Japanese nodal-station classification along the left paracardial/esophagocardiac region. Higher upper-third/cardia relevance is directional scaffold logic, not validated patient-level risk.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Lesser curvature",
+      "label": "3",
+      "x": 55,
+      "y": 35,
+      "baseRisk": 14,
+      "note": "Primary drainage station along the lesser curvature. Frequently involved in tumors of all locations.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Lesser-curvature station defined along left/right gastric artery branches; CT-based mapping reports higher metastatic-risk density around left gastric artery branches. Frequently relevant across locations, but percentage is scaffold.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Greater curvature",
+      "label": "4",
+      "x": 30,
+      "y": 50,
+      "baseRisk": 12,
+      "note": "Important for lower-third tumors along the greater curvature. Dissected in both subtotal and total gastrectomy.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Greater-curvature basin follows short gastric and gastroepiploic vessels. Directional risk varies by tumor location; current percentage is a concept value pending registry calibration.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Suprapyloric",
+      "label": "5",
+      "x": 62,
+      "y": 65,
+      "baseRisk": 7,
+      "note": "Suprapyloric station along the right gastric artery. Relevant for distal tumors, dissected in subtotal gastrectomy.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Suprapyloric station lies along the right gastric artery and is part of distal/perigastric drainage logic. Current value illustrates distal-tumor relevance but is not clinically calibrated.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Infrapyloric",
+      "label": "6",
+      "x": 50,
+      "y": 78,
+      "baseRisk": 16,
+      "note": "Infrapyloric station. Most commonly involved station in lower-third gastric cancer.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Infrapyloric station lies inferior to the pylorus along right gastroepiploic vessels. Distal-tumor modifier reflects expected drainage pattern; probability remains scaffold.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Left gastric artery",
+      "label": "7",
+      "x": 42,
+      "y": 22,
+      "baseRisk": 18,
+      "note": "Left gastric artery nodes. Key station with high risk across all tumor locations. Central to D2 dissection.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Left-gastric-artery station is a central D2 station; CT mapping describes risk concentration around the left gastric artery. High displayed value is concept-only pending KLASS/SNUH calibration.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Common hepatic artery",
+      "label": "8a",
+      "x": 70,
+      "y": 45,
+      "baseRisk": 10,
+      "note": "Common hepatic artery nodes (station 8a). Routinely dissected in D2 lymphadenectomy for distal and middle tumors.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Common-hepatic-artery station is part of regional D2 dissection anatomy. Directional relevance is guideline/anatomy-informed, but displayed percentage is not a validated risk estimate.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Celiac artery",
+      "label": "9",
+      "x": 38,
+      "y": 30,
+      "baseRisk": 12,
+      "note": "Celiac artery nodes. Dissected in D2 gastrectomy. Higher relevance for proximal and middle-third tumors.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Celiac-axis station is a regional D2 station around the celiac artery. CT mapping localizes basins anterior to the celiac artery; current value is scaffold.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Proximal splenic artery",
+      "label": "11p",
+      "x": 18,
+      "y": 35,
+      "baseRisk": 7,
+      "note": "Proximal splenic artery nodes. Routinely dissected in total gastrectomy. Adjacent to splenic hilum.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Proximal splenic-artery station is anatomically defined along the splenic artery; relevance increases in proximal/total gastrectomy contexts. Displayed value is not patient-level evidence.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Hepatoduodenal ligament",
+      "label": "12a",
+      "x": 75,
+      "y": 60,
+      "baseRisk": 5,
+      "note": "Hepatoduodenal ligament nodes. Less commonly involved in gastric cancer. Dissected in extended D2+ procedures.",
+      "evidenceStatus": "scaffold_directional_not_clinical_probability",
+      "sourceNote": "Hepatoduodenal-ligament station follows proper hepatic artery/bile duct/portal-vein region; less routine for standard distal patterns and more extended-context dependent. Percentage remains scaffold.",
+      "sourceRefs": [
+        "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition), Gastric Cancer 2023 / PMC9813208",
+        "Degiuli et al. Classification of nodal stations in gastric cancer, Transl Gastroenterol Hepatol 2017 / PMC5313280",
+        "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation, Oncotarget 2017 / PMC5522214",
+        "Lymph Node Metastasis of Gastric Cancer, Cancers 2013 / PMC3757408"
+      ]
+    }
+  ],
+  "modifiers": {
+    "location": {
+      "upper": {
+        "1": 1.8,
+        "2": 2.0,
+        "3": 1.1,
+        "4": 0.9,
+        "5": 0.5,
+        "6": 0.4,
+        "7": 1.7,
+        "8": 1.0,
+        "9": 1.5,
+        "11": 1.6,
+        "12": 0.6
+      },
+      "middle": {
+        "1": 1.1,
+        "2": 1.0,
+        "3": 1.4,
+        "4": 1.3,
+        "5": 0.9,
+        "6": 1.0,
+        "7": 1.2,
+        "8": 1.1,
+        "9": 1.1,
+        "11": 0.9,
+        "12": 0.9
+      },
+      "lower": {
+        "1": 0.3,
+        "2": 0.3,
+        "3": 1.6,
+        "4": 1.7,
+        "5": 1.8,
+        "6": 2.0,
+        "7": 0.9,
+        "8": 1.3,
+        "9": 0.8,
+        "11": 0.5,
+        "12": 1.6
+      }
+    },
+    "depth": {
+      "T1": 0.55,
+      "T2": 0.85,
+      "T3": 1.15,
+      "T4": 1.55
+    },
+    "histology": {
+      "differentiated": 0.85,
+      "undifferentiated": 1.12,
+      "signet": 1.28
+    },
+    "size": {
+      "formula": "0.7 + (sizeCm * 0.1)",
+      "note": "Linear scaling: 1cm → 0.8×, 5cm → 1.2×, 9cm → 1.6×"
+    }
+  },
+  "modifierEvidence": {
+    "summary": "Phase 6 classification. Each scaffold modifier is graded for how well literature supports it. In every case the magnitude (the exact multiplier/formula) is heuristic and not fitted; only the direction is, in some cases, source-backed. Portfolio UI keeps these controls disabled and surfaces only the T-stage descriptive layer.",
+    "location": {
+      "classification": "source_backed_direction_only",
+      "evidenceStatus": "direction_supported_magnitude_uncalibrated",
+      "sourceRefs": ["SR-LOC-001", "SR-LOGICA-001"],
+      "rationale": "Tumor-location directionality is supported by per-station data (PMC10093249): proximal/lesser-curvature drainage favours stations 1/2/7/9, distal/greater-curvature favours 4/5/6, and Western LOGICA pattern data (PMC9587950) corroborate proximal→1/2/7 vs distal→5/6/8. However the published per-station rates are conditional on node-positive, distal cohorts and are not whole-cohort station probabilities. The exact multipliers here are heuristic; only their direction is source-backed. LOGICA also shows every station 1–9/11/12a can metastasise regardless of location, so modifiers must not zero a station out.",
+      "decision": "Keep as qualitative/directional overlay only; do not present the numeric multipliers as calibrated."
+    },
+    "depth": {
+      "classification": "direction_source_backed_magnitude_heuristic",
+      "evidenceStatus": "direction_strongly_source_backed_magnitude_heuristic",
+      "sourceRefs": ["SR-TSTAGE-001", "SR-MSG-001"],
+      "rationale": "Deeper T stage strongly increases station-level metastasis. Directly source-backed by the descriptive prevalence layer (SR-TSTAGE-001) and by multivariable OR 10.57 (95% CI 5.95–18.75) for T3 vs T1 in SR-MSG-001 (PMC7970333). The descriptive T-stage layer should be preferred over these multipliers when a numeric depth effect is needed; the multipliers themselves remain heuristic.",
+      "decision": "Prefer the descriptive T-stage prevalence layer; retain the multipliers only as scaffold."
+    },
+    "histology": {
+      "classification": "direction_source_backed_magnitude_heuristic",
+      "evidenceStatus": "direction_source_backed_magnitude_heuristic",
+      "sourceRefs": ["SR-MSG-001"],
+      "rationale": "Poorer differentiation increases LN metastasis risk: 9.5% (well) vs 17.7% (moderate) vs 23.3% (poorly differentiated), multivariable OR 2.88 (95% CI 1.45–5.73, poorly vs well) in SR-MSG-001. Direction is source-backed; the 0.85/1.12/1.28 multipliers are heuristic and not fitted. The scaffold's separate 'signet' bucket is not independently quantified in the source.",
+      "decision": "Direction retained; magnitudes flagged heuristic until fitted coefficients exist."
+    },
+    "size": {
+      "classification": "direction_source_backed_magnitude_heuristic",
+      "evidenceStatus": "direction_source_backed_magnitude_heuristic",
+      "sourceRefs": ["SR-MSG-001"],
+      "rationale": "Larger tumors carry higher LN metastasis risk: 32.8% (≥4.1 cm) vs 18.8% (≤4 cm), multivariable OR 2.10 (95% CI 1.20–3.67) in SR-MSG-001. The linear 0.7 + 0.1·sizeCm formula is heuristic; only the monotonic increasing direction is source-backed, and the source dichotomises at 4 cm rather than giving a per-cm coefficient.",
+      "decision": "Direction retained; replace the linear formula with a fitted/threshold effect once available."
+    }
+  },
+  "meta": {
+    "disclaimer": "Concept scaffold — not validated for clinical use. Percentages are illustrative directional estimates, not patient-level probabilities.",
+    "evidenceStatus": "literature_informed_scaffold_pending_KLASS_SNUH_calibration",
+    "sources": [
+      {
+        "label": "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9813208/",
+        "use": "D1/D1+/D2 lymphadenectomy context and regional station framework"
+      },
+      {
+        "label": "Degiuli et al. Classification of nodal stations in gastric cancer",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5313280/",
+        "use": "JGCA nodal-station definitions and anatomical boundaries"
+      },
+      {
+        "label": "CT-based vessel-guided mapping of 16 gastric lymph-node stations",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5522214/",
+        "use": "radiographic station localization and metastasis-density rationale"
+      },
+      {
+        "label": "Lymph Node Metastasis of Gastric Cancer review",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3757408/",
+        "use": "general LNM risk factors: depth, size, histology, location; CT limitations"
+      }
+    ],
+    "calibrationNeeded": "Replace scaffold values only after station-level KLASS/SNUH registry calibration or a directly applicable published station-level model."
+  }
+}

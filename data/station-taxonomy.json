@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "notes": "Station taxonomy for normalizing literature sources. Proxy mappings must remain visible in downstream UI and tests.",
+  "stations": [
+    {"canonicalId":"1","displayLabel":"1","name":"Right paracardial","aliases":["1","right paracardial"],"proxySeverity":"none"},
+    {"canonicalId":"2","displayLabel":"2","name":"Left paracardial","aliases":["2","left paracardial"],"proxySeverity":"none"},
+    {"canonicalId":"3","displayLabel":"3","name":"Lesser curvature","aliases":["3","lesser curvature","3a","3b"],"proxySeverity":"low","proxyNote":"Some sources aggregate 3a and 3b as station 3."},
+    {"canonicalId":"4","displayLabel":"4","name":"Greater curvature","aliases":["4","greater curvature","4sa","4sb","4d"],"proxySeverity":"moderate","proxyNote":"Many sources aggregate 4sa/4sb/4d as station 4."},
+    {"canonicalId":"5","displayLabel":"5","name":"Suprapyloric","aliases":["5","suprapyloric"],"proxySeverity":"none"},
+    {"canonicalId":"6","displayLabel":"6","name":"Infrapyloric","aliases":["6","infrapyloric"],"proxySeverity":"none"},
+    {"canonicalId":"7","displayLabel":"7","name":"Left gastric artery","aliases":["7","left gastric artery"],"proxySeverity":"none"},
+    {"canonicalId":"8a","displayLabel":"8a","name":"Common hepatic artery, anterior group","aliases":["8a","common hepatic artery anterior"],"proxySeverity":"none","sourceAliases":[{"alias":"8","proxySeverity":"moderate","proxyNote":"Station 8 is broader than 8a; use only as proxy until exact 8a values are available."}]},
+    {"canonicalId":"9","displayLabel":"9","name":"Celiac artery","aliases":["9","celiac artery","coeliac axis"],"proxySeverity":"none"},
+    {"canonicalId":"10","displayLabel":"10","name":"Splenic hilum","aliases":["10","splenic hilum"],"proxySeverity":"none"},
+    {"canonicalId":"11p","displayLabel":"11p","name":"Proximal splenic artery","aliases":["11p","proximal splenic artery"],"proxySeverity":"none","sourceAliases":[{"alias":"11","proxySeverity":"moderate","proxyNote":"Station 11 may aggregate 11p and 11d; use as proxy only with warning."}]},
+    {"canonicalId":"12a","displayLabel":"12a","name":"Hepatoduodenal ligament along proper hepatic artery","aliases":["12a","hepatoduodenal ligament"],"proxySeverity":"none","sourceAliases":[{"alias":"12","proxySeverity":"moderate","proxyNote":"Station 12 may aggregate 12a/12b/12p; use as proxy only with warning."}]},
+    {"canonicalId":"13","displayLabel":"13","name":"Posterior pancreatic head","aliases":["13"],"proxySeverity":"none"},
+    {"canonicalId":"14","displayLabel":"14","name":"Superior mesenteric vein area","aliases":["14","14v"],"proxySeverity":"moderate","proxyNote":"Some sources report 14 while guidelines often distinguish 14v."},
+    {"canonicalId":"15","displayLabel":"15","name":"Middle colic vessels","aliases":["15"],"proxySeverity":"none"},
+    {"canonicalId":"16","displayLabel":"16","name":"Para-aortic","aliases":["16"],"proxySeverity":"none"},
+    {"canonicalId":"19","displayLabel":"19","name":"Infradiaphragmatic","aliases":["19"],"proxySeverity":"none"},
+    {"canonicalId":"20","displayLabel":"20","name":"Esophageal hiatus","aliases":["20"],"proxySeverity":"none"}
+  ]
+}

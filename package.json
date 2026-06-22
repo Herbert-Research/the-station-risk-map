@@ -1,0 +1,20 @@
+{
+  "name": "f-r-phd-station-risk-map",
+  "version": "0.2.0",
+  "private": false,
+  "description": "Interactive station-specific gastric lymph-node risk-map research repo with scaffold and source-backed descriptive prevalence layers; not clinically validated.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/validate-risk-model.cjs && node tests/validate-descriptive-prevalence.cjs && node tests/validate-data-integrity.cjs && node tests/validate-calibration.cjs",
+    "calibrate": "node src/calibration/run-calibration.cjs",
+    "generate-fixture": "node scripts/generate-synthetic-fixture.cjs"
+  },
+  "keywords": [
+    "gastric-cancer",
+    "lymph-node",
+    "station-risk",
+    "scaffold",
+    "phd-research"
+  ],
+  "license": "MIT"
+}

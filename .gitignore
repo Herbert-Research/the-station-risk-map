@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+coverage/
+
+# Never commit real patient-level data. Only the schema template and the
+# synthetic fixture are tracked; anything else dropped here stays local.
+data/patient-level/*.csv
+!data/patient-level/TEMPLATE.csv
+!data/patient-level/synthetic_fixture.csv
+

@@ -1,0 +1,68 @@
+source_id,station_reported,station_canonical,t_stage,n_positive,n_examined,rate_percent,is_proxy,proxy_note,evidence_level
+SR-TSTAGE-001,1,1,T1,17,2445,0.7,false,,systematic_review
+SR-TSTAGE-001,1,1,T2,31,485,6.4,false,,systematic_review
+SR-TSTAGE-001,1,1,T3,88,352,25.0,false,,systematic_review
+SR-TSTAGE-001,1,1,T4,375,1573,23.8,false,,systematic_review
+SR-TSTAGE-001,2,2,T1,3,1822,0.2,false,,systematic_review
+SR-TSTAGE-001,2,2,T2,11,355,3.1,false,,systematic_review
+SR-TSTAGE-001,2,2,T3,54,187,28.9,false,,systematic_review
+SR-TSTAGE-001,2,2,T4,269,1494,18.0,false,,systematic_review
+SR-TSTAGE-001,3,3,T1,135,2452,5.5,false,,systematic_review
+SR-TSTAGE-001,3,3,T2,106,485,21.9,false,,systematic_review
+SR-TSTAGE-001,3,3,T3,148,353,41.9,false,,systematic_review
+SR-TSTAGE-001,3,3,T4,1118,1574,71.0,false,,systematic_review
+SR-TSTAGE-001,4,4,T1,79,2452,3.2,false,"aggregated station 4; not separated into 4sa/4sb/4d",systematic_review
+SR-TSTAGE-001,4,4,T2,69,485,14.2,false,"aggregated station 4; not separated into 4sa/4sb/4d",systematic_review
+SR-TSTAGE-001,4,4,T3,70,353,19.8,false,"aggregated station 4; not separated into 4sa/4sb/4d",systematic_review
+SR-TSTAGE-001,4,4,T4,686,1574,43.6,false,"aggregated station 4; not separated into 4sa/4sb/4d",systematic_review
+SR-TSTAGE-001,5,5,T1,13,2429,0.5,false,,systematic_review
+SR-TSTAGE-001,5,5,T2,19,478,4.0,false,,systematic_review
+SR-TSTAGE-001,5,5,T3,37,349,10.6,false,,systematic_review
+SR-TSTAGE-001,5,5,T4,155,1569,9.9,false,,systematic_review
+SR-TSTAGE-001,6,6,T1,72,2452,2.9,false,,systematic_review
+SR-TSTAGE-001,6,6,T2,89,485,18.4,false,,systematic_review
+SR-TSTAGE-001,6,6,T3,78,353,22.1,false,,systematic_review
+SR-TSTAGE-001,6,6,T4,540,1573,34.3,false,,systematic_review
+SR-TSTAGE-001,7,7,T1,32,2451,1.3,false,,systematic_review
+SR-TSTAGE-001,7,7,T2,47,483,9.7,false,,systematic_review
+SR-TSTAGE-001,7,7,T3,76,353,21.5,false,,systematic_review
+SR-TSTAGE-001,7,7,T4,565,1574,35.9,false,,systematic_review
+SR-TSTAGE-001,8,8a,T1,19,2439,0.8,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",systematic_review
+SR-TSTAGE-001,8,8a,T2,38,483,7.9,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",systematic_review
+SR-TSTAGE-001,8,8a,T3,49,349,14.0,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",systematic_review
+SR-TSTAGE-001,8,8a,T4,443,1573,28.2,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",systematic_review
+SR-TSTAGE-001,9,9,T1,11,2403,0.5,false,,systematic_review
+SR-TSTAGE-001,9,9,T2,17,480,3.5,false,,systematic_review
+SR-TSTAGE-001,9,9,T3,16,342,4.7,false,,systematic_review
+SR-TSTAGE-001,9,9,T4,296,1567,18.9,false,,systematic_review
+SR-TSTAGE-001,10,10,T1,0,680,0.0,false,,systematic_review
+SR-TSTAGE-001,10,10,T2,3,357,0.8,false,,systematic_review
+SR-TSTAGE-001,10,10,T3,17,188,9.0,false,,systematic_review
+SR-TSTAGE-001,10,10,T4,134,1489,9.0,false,,systematic_review
+SR-TSTAGE-001,11,11p,T1,5,1237,0.4,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",systematic_review
+SR-TSTAGE-001,11,11p,T2,12,474,2.5,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",systematic_review
+SR-TSTAGE-001,11,11p,T3,17,335,5.1,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",systematic_review
+SR-TSTAGE-001,11,11p,T4,223,1567,14.2,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",systematic_review
+SR-TSTAGE-001,12,12a,T1,3,440,0.7,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",systematic_review
+SR-TSTAGE-001,12,12a,T2,15,463,3.2,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",systematic_review
+SR-TSTAGE-001,12,12a,T3,14,326,4.3,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",systematic_review
+SR-TSTAGE-001,12,12a,T4,134,1557,8.6,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",systematic_review
+SR-TSTAGE-001,13,13,T2,0,354,0.0,false,,systematic_review
+SR-TSTAGE-001,13,13,T3,1,177,0.6,false,,systematic_review
+SR-TSTAGE-001,13,13,T4,40,1481,2.7,false,,systematic_review
+SR-TSTAGE-001,14,14,T1,2,1408,0.1,false,,systematic_review
+SR-TSTAGE-001,14,14,T2,3,455,0.7,false,,systematic_review
+SR-TSTAGE-001,14,14,T3,7,310,2.3,false,,systematic_review
+SR-TSTAGE-001,14,14,T4,67,1557,4.3,false,,systematic_review
+SR-TSTAGE-001,15,15,T2,0,354,0.0,false,,systematic_review
+SR-TSTAGE-001,15,15,T3,0,177,0.0,false,,systematic_review
+SR-TSTAGE-001,15,15,T4,11,1481,0.7,false,,systematic_review
+SR-TSTAGE-001,16,16,T2,0,354,0.0,false,,systematic_review
+SR-TSTAGE-001,16,16,T3,4,177,2.3,false,,systematic_review
+SR-TSTAGE-001,16,16,T4,126,1481,8.5,false,,systematic_review
+SR-TSTAGE-001,19,19,T2,0,26,0.0,false,,systematic_review
+SR-TSTAGE-001,19,19,T3,1,177,0.6,false,,systematic_review
+SR-TSTAGE-001,19,19,T4,1,110,0.9,false,,systematic_review
+SR-TSTAGE-001,20,20,T2,0,26,0.0,false,,systematic_review
+SR-TSTAGE-001,20,20,T3,0,177,0.0,false,,systematic_review
+SR-TSTAGE-001,20,20,T4,1,110,0.9,false,,systematic_review

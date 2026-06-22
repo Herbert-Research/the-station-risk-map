@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "id": "SR-TSTAGE-001",
+      "title": "Prevalence of nodal metastases in the individual lymph node stations for different T-stages in gastric cancer: a systematic review",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9852106/",
+      "use": "Primary station-by-T-stage prevalence table; first candidate for descriptive evidence layer",
+      "status": "extract_first",
+      "limitations": ["Some stations reported as broader station groups, e.g. 8, 11, 12 rather than exact 8a, 11p, 12a"]
+    },
+    {
+      "id": "SR-LOC-001",
+      "title": "Pattern of Distribution of Lymph Node Metastases in Individual Stations in Middle and Lower Gastric Carcinoma",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10093249/",
+      "use": "Location, depth, size, differentiation directionality for distal gastric cancer",
+      "status": "extracted",
+      "extractedInto": "data/extracted/station_rates_by_location_distal_gc.csv",
+      "cohort": "162 node-positive patients, middle/lower-third (distal) GC, D2, two Italian institutions",
+      "verification": "Per-station subgroup counts (middle+lower and greater+lesser) sum exactly to each station overall; transcription internally consistent",
+      "limitations": ["Node-positive-only cohort: rates are conditional on N+, not whole-cohort station probabilities", "Distal (middle/lower-third) only; not generalizable to upper-third GC", "Stations 8/11/12 reported, used as proxies for 8a/11p/12a; station 4 aggregated", "Group-total denominators (83/79); stations 10/11 not dissected in every patient"]
+    },
+    {
+      "id": "SR-MSG-001",
+      "title": "Assessment of Lymph Node Metastasis in Patients With Gastric Cancer to Identify Those Suitable for Middle Segmental Gastrectomy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7970333/",
+      "use": "Multivariable risk factors (size, differentiation, depth) for LN metastasis; high/middle-body GC",
+      "status": "extracted",
+      "cohort": "701 patients, middle-body/high-body GC, total/subtotal gastrectomy D1+ to D2+, National Cancer Center, Korea",
+      "extractedFindings": {
+        "size": "≥4.1 cm 32.8% vs ≤4 cm 18.8%; multivariable OR 2.10 (95% CI 1.20–3.67), p=0.009 (larger = higher risk)",
+        "differentiation": "well 9.5% / moderate 17.7% / poorly 23.3%; OR 2.88 (95% CI 1.45–5.73, poorly vs well), p=0.002",
+        "depth": "T3 vs T1 OR 10.57 (95% CI 5.95–18.75), p<0.001"
+      },
+      "limitations": ["Specific to middle/high-body GC and MSG selection context", "Factors reported as ORs / dichotomized groups, not per-cm coefficients"]
+    },
+    {
+      "id": "SR-PRED-001",
+      "title": "A prediction model for lymph node metastasis in early-stage gastric cancer: Toward tailored lymphadenectomy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31301150/",
+      "doi": "10.1002/jso.25628",
+      "use": "Future station-location prediction model variables and station-level AUC concept",
+      "status": "full_text_needed",
+      "limitations": ["PubMed abstract only available in current audit; full text needed for coefficients/station details"]
+    },
+    {
+      "id": "SR-JGCA-001",
+      "title": "JGCA station definitions and treatment guideline lymphadenectomy framework",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5313280/",
+      "use": "Station taxonomy, D1/D2 definitions, anatomical vocabulary",
+      "status": "supporting_source",
+      "limitations": ["Anatomy/guideline source, not station-risk calibration"]
+    },
+    {
+      "id": "SR-CTMAP-001",
+      "title": "Consistency mapping of 16 lymph node stations in gastric cancer by CT-based vessel-guided delineation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5522214/",
+      "use": "Map coordinate/anatomical localization support",
+      "status": "retry_fetch_later",
+      "limitations": ["Useful for anatomy/localization more than probability calibration"]
+    },
+    {
+      "id": "SR-LOGICA-001",
+      "title": "Pattern of lymph node metastases in gastric cancer: a side-study of the multicenter LOGICA-trial",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9587950/",
+      "use": "Western/multicenter directional corroboration of location patterns",
+      "status": "extracted_qualitative",
+      "cohort": "212 patients, Dutch multicenter prospective LOGICA trial (Western population)",
+      "extractedFindings": {
+        "overall": "Most frequent stations 3 (23%), 4 (21%), 6 (22%)",
+        "location": "Proximal tumors → stations 1/2/7; distal tumors → 5/6/8",
+        "caution": "Every station 1–9/11/12a showed metastases regardless of tumor location, cT-stage, histology, or NAC"
+      },
+      "limitations": ["Per-station numeric table presented in figures/supplement, not cleanly extractable as text; used qualitatively only"]
+    },
+    {
+      "id": "DC-TCGA-001",
+      "title": "TCGA Stomach Adenocarcinoma clinical data (PanCancer Atlas 2018)",
+      "url": "https://www.cbioportal.org/study/summary?id=stad_tcga_pan_can_atlas_2018",
+      "use": "External real-world cohort context only: T/N stage, ICD-10 sub-location, histology, grade distributions, and an overall pN+ plausibility cross-check against the systematic review.",
+      "status": "context_only",
+      "localCopy": "data/source/tcga_2018_clinical_data.tsv",
+      "limitations": [
+        "NO per-station lymph-node labels — has overall AJCC N stage only, so it cannot calibrate station-level risk",
+        "Resection cohort enriched for advanced disease; pN is count-based, not station-based",
+        "Must never be blended into the station model; descriptive/plausibility use only"
+      ]
+    }
+  ]
+}

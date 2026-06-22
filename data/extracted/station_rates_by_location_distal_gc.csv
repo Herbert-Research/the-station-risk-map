@@ -1,0 +1,61 @@
+source_id,station_reported,station_canonical,location_axis,location_group,n_positive,n_examined,rate_percent,is_proxy,proxy_note,cohort_conditioning,evidence_level
+SR-LOC-001,1,1,overall,all,9,162,5.5,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,1,1,circular,middle_third,9,83,10.8,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,1,1,circular,lower_third,0,79,0.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,1,1,longitudinal,greater_curvature,0,83,0.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,1,1,longitudinal,lesser_curvature,9,79,11.4,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,2,2,overall,all,8,162,4.9,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,2,2,circular,middle_third,7,83,8.4,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,2,2,circular,lower_third,1,79,1.2,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,2,2,longitudinal,greater_curvature,3,83,3.6,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,2,2,longitudinal,lesser_curvature,5,79,6.3,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,3,3,overall,all,60,162,37.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,3,3,circular,middle_third,30,83,36.1,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,3,3,circular,lower_third,30,79,37.9,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,3,3,longitudinal,greater_curvature,30,83,36.1,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,3,3,longitudinal,lesser_curvature,30,79,37.9,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,4,4,overall,all,86,162,53.1,false,"aggregated station 4; not separated into 4sa/4sb/4d",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,4,4,circular,middle_third,48,83,57.8,false,"aggregated station 4; not separated into 4sa/4sb/4d",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,4,4,circular,lower_third,38,79,48.1,false,"aggregated station 4; not separated into 4sa/4sb/4d",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,4,4,longitudinal,greater_curvature,65,83,78.3,false,"aggregated station 4; not separated into 4sa/4sb/4d",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,4,4,longitudinal,lesser_curvature,21,79,26.5,false,"aggregated station 4; not separated into 4sa/4sb/4d",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,5,5,overall,all,33,162,20.4,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,5,5,circular,middle_third,14,83,16.8,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,5,5,circular,lower_third,19,79,24.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,5,5,longitudinal,greater_curvature,31,83,37.3,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,5,5,longitudinal,lesser_curvature,2,79,2.5,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,6,6,overall,all,10,162,6.2,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,6,6,circular,middle_third,3,83,3.6,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,6,6,circular,lower_third,7,79,8.8,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,6,6,longitudinal,greater_curvature,10,83,12.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,6,6,longitudinal,lesser_curvature,0,79,0.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,7,7,overall,all,25,162,15.4,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,7,7,circular,middle_third,20,83,24.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,7,7,circular,lower_third,5,79,6.3,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,7,7,longitudinal,greater_curvature,7,83,8.4,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,7,7,longitudinal,lesser_curvature,18,79,22.7,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,8,8a,overall,all,46,162,28.4,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,8,8a,circular,middle_third,31,83,37.3,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,8,8a,circular,lower_third,15,79,18.9,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,8,8a,longitudinal,greater_curvature,9,83,10.8,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,8,8a,longitudinal,lesser_curvature,37,79,46.8,true,"source reports station 8; portfolio station is 8a, so this is a proxy until exact 8a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,9,9,overall,all,23,162,14.2,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,9,9,circular,middle_third,19,83,22.8,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,9,9,circular,lower_third,4,79,5.0,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,9,9,longitudinal,greater_curvature,9,83,10.8,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,9,9,longitudinal,lesser_curvature,14,79,17.7,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,10,10,overall,all,24,162,14.8,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,10,10,circular,middle_third,19,83,22.8,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,10,10,circular,lower_third,5,79,6.3,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,10,10,longitudinal,greater_curvature,22,83,26.5,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,10,10,longitudinal,lesser_curvature,2,79,2.5,false,,node_positive_only,observational_cohort_node_positive
+SR-LOC-001,11,11p,overall,all,17,162,10.5,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,11,11p,circular,middle_third,15,83,18.0,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,11,11p,circular,lower_third,2,79,2.5,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,11,11p,longitudinal,greater_curvature,17,83,20.4,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,11,11p,longitudinal,lesser_curvature,0,79,0.0,true,"source reports station 11; portfolio station is 11p, so this is a proxy until exact 11p evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,12,12a,overall,all,30,162,18.5,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,12,12a,circular,middle_third,18,83,21.7,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,12,12a,circular,lower_third,12,79,15.1,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,12,12a,longitudinal,greater_curvature,4,83,4.8,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",node_positive_only,observational_cohort_node_positive
+SR-LOC-001,12,12a,longitudinal,lesser_curvature,26,79,32.9,true,"source reports station 12; portfolio station is 12a, so this is a proxy until exact 12a evidence is extracted",node_positive_only,observational_cohort_node_positive

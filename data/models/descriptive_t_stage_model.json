@@ -1,0 +1,19 @@
+{
+  "id": "descriptive_t_stage_prevalence_v0_2",
+  "version": "0.2.0",
+  "modelType": "descriptive_prevalence_lookup",
+  "clinicalUse": false,
+  "sourceTable": "data/extracted/station_rates_by_t_stage_systematic_review.csv",
+  "sourceId": "SR-TSTAGE-001",
+  "description": "Published station-level lymph-node metastasis prevalence by pathological T stage, extracted from a systematic review. This is not patient-specific risk prediction.",
+  "supportedTStages": ["T1", "T2", "T3", "T4"],
+  "uiLanguage": {
+    "preferredLabel": "Published prevalence",
+    "avoidLabels": ["personalized risk", "clinical risk", "prediction"]
+  },
+  "proxyStations": {
+    "8a": "Source reports station 8; portfolio station 8a should display proxy warning.",
+    "11p": "Source reports station 11; portfolio station 11p should display proxy warning.",
+    "12a": "Source reports station 12; portfolio station 12a should display proxy warning."
+  }
+}
